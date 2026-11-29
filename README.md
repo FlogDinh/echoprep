@@ -32,6 +32,8 @@ Không cần đăng nhập; không có đăng ký, phân quyền theo account, �
 
 Khi chọn từng test, bảng **Lịch sử · Reading/Listening Test N** xuất hiện ngay dưới phần bắt đầu. Bảng chỉ liệt kê các lượt của đúng môn/Vol/Test đó, mới nhất trước: ngày nộp, thời lượng, tổng câu đúng và số câu đúng từng Passage (Reading) hoặc Section (Listening). Điểm được đọc từ kết quả đã lưu, áp dụng cả các lượt cũ. Chọn **Xem lại** để mở đáp án, highlight và chữa bài của đúng lượt; trở về vẫn giữ test đang chọn. Bài chưa có key hiển thị “Chưa chấm”.
 
+**Giao diện danh sách:** màn **Danh sách đề luyện** (nút Quay lại) và **Lịch sử làm bài** dùng kiểu trang quản trị: tiêu đề + breadcrumb, ô tìm theo tên/mã bài (vd. `L9-T03`, `R9-T01`) với nút **Tìm kiếm**, lọc Kỹ năng / Vol / Trạng thái (lịch sử có thêm khoảng ngày nộp và Đã chấm/Chưa chấm), bảng bấm tiêu đề cột để sắp xếp, nhãn màu kết quả (xanh lá ≥30/40, xanh dương 20–29, đỏ <20, vàng = chưa chấm), phân trang 10 dòng + ô Trang + Tổng số. Web mở vào Danh sách đề (hiện cả Vol 8 và Vol 9, lọc bằng dropdown); nút **Lịch sử** của một bài mở khung trượt bên phải với các lượt của bài đó, không rời danh sách. Mã lượt có dạng `L9-T01 · #3` (lượt thứ 3 của bài đó). Code ở `dist/list-views.js` và `dist/list-ui.css`.
+
 ## Làm bài và chữa bài
 
 - Giao diện làm bài theo kiểu thi IELTS trên máy: thanh trên tối (đồng hồ ở giữa), khung **Part N** với câu “Read the text below / Listen and answer questions …”, ẩn thư viện đề khi đang làm bài. Reading chia hai khung bài đọc/câu hỏi có vạch ngăn.
