@@ -173,3 +173,77 @@ body.ready-mode .source-notes{border:1px solid #f3dfaa;border-top:0}
 @media(max-width:700px){body.ready-mode:not(.list-mode) main{padding:10px}body.ready-mode .test-heading,body.ready-mode #start-panel{padding-left:14px;padding-right:14px}}
 body.ready-mode:not(.list-mode){min-height:100vh}
 body.ready-mode .test-history-empty{font-size:13px;background:#fafbfc;border-color:#cfd5dc}
+
+/* ---------- Ôn Collocations: same page frame, filters, buttons and table as the lists ---------- */
+body.collocations-page{background:#ebedf0;font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+.collocations-page header{background:linear-gradient(#444,#222);border-bottom:1px solid #000;padding:6px 14px;gap:12px;color:#eee}
+.collocations-page .brand{color:#fff;font-size:17px}
+.collocations-page .breadcrumb{color:#d4d4d4;font-size:13px}.collocations-page .breadcrumb span{color:#8c8c8c}
+.collocations-page .learning-menu{display:flex;flex-wrap:nowrap;gap:6px;margin:0 0 0 auto}
+.collocations-page .learning-menu a{flex:none;background:linear-gradient(#fdfdfd,#d6d6d6);border:1px solid #777;border-radius:4px;color:#111;padding:4px 12px;font-size:13px;line-height:1.4;text-decoration:none;font-weight:400}
+.collocations-page .learning-menu a:hover{background:linear-gradient(#fff,#e6e6e6)}
+.collocations-page .learning-menu a.learning-active{background:linear-gradient(#5aa5ef,#2f7fd1);border-color:#1d5ea6;color:#fff;font-weight:400}
+.collocations-page .workspace{display:block;max-width:none;min-height:0}
+.collocations-page main{padding:24px;max-width:none}
+.collocations-page .ep-page-head h1{font-size:22px}
+.ep-sub{margin:4px 0 0;font-size:12.5px;color:var(--ep-muted)}
+.colloc-filters{margin-bottom:22px}
+.ep-field{display:flex;align-items:center;gap:10px;min-width:0}
+.colloc-filters .ep-select{width:260px}
+.colloc-filters .ep-filter-row{gap:12px 28px}
+.colloc-filters .ep-label{min-width:64px}
+
+/* Topic chips */
+.ep-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ep-chips button,#topic-menu button{width:auto;height:32px;display:inline-flex;align-items:center;gap:7px;padding:0 14px;border:1px solid #c9d0d8;border-radius:3px;background:#fff;color:#34404c;font-size:13px;font-weight:600;box-shadow:none;text-align:left}
+.ep-chips button:hover,#topic-menu button:hover{background:#f1f4f7}
+#topic-menu button small{display:inline;margin:0;font-size:11.5px;font-weight:400;color:var(--ep-muted)}
+#topic-menu button[aria-current=page]{background:var(--ep-blue);border-color:var(--ep-blue);color:#fff}
+#topic-menu button[aria-current=page] small{color:#dbe9fb}
+
+/* Tabs above the content */
+.ep-tabs,.collocations-page .colloc-tabs{display:flex;gap:0;padding:0;border:0;border-radius:0;background:none}
+.ep-tabs button,.collocations-page .colloc-tabs button{height:34px;padding:0 18px;border:1px solid #c9d0d8;margin-left:-1px;border-radius:0;background:#fff;color:#34404c;font-size:13px;font-weight:600;box-shadow:none}
+.ep-tabs button:first-child{margin-left:0;border-radius:3px 0 0 3px}.ep-tabs button:last-child{border-radius:0 3px 3px 0}
+.ep-tabs button[aria-selected=true],.collocations-page .colloc-tabs button[aria-selected=true]{background:var(--ep-blue);border-color:var(--ep-blue);color:#fff;position:relative;box-shadow:none}
+
+/* Flashcard area */
+.collocations-page #flashcard-panel{border:1px solid var(--ep-line);padding:18px 22px 14px;background:#fff}
+.collocations-page .colloc-card-meta{font-size:12.5px;color:#3a4550}
+.collocations-page #card-group{background:#dcebfb;color:#1d5fa8;border-radius:999px;padding:3px 10px;font-weight:600;font-size:11.5px}
+.collocations-page #flashcard{border-radius:4px;border:1px solid #cfd8e3;box-shadow:none;background:linear-gradient(180deg,#fbfcfe,#f1f5fa)}
+.collocations-page .colloc-card-controls button,.collocations-page #card-pronunciation button{height:34px;padding:0 18px;border-radius:3px;border:1px solid #c9d0d8;background:#fff;color:#34404c;font-size:13px;font-weight:600}
+.collocations-page .colloc-card-controls button:hover,.collocations-page #card-pronunciation button:hover{background:#f1f4f7}
+.collocations-page .colloc-card-controls .primary,.collocations-page #pronounce{background:var(--ep-blue);border-color:var(--ep-blue);color:#fff}
+.collocations-page .colloc-card-controls .primary:hover,.collocations-page #pronounce:hover{background:#256bb5}
+
+/* Word list table */
+.collocations-page .colloc-list-heading{margin-bottom:12px}
+.collocations-page .colloc-list-heading h2{font-size:13px;font-weight:400;color:#3a4550}
+.collocations-page .colloc-list-heading span{font-size:13px;color:var(--ep-text)}
+.collocations-page .ep-table.colloc-wordlist{min-width:680px}
+.collocations-page .colloc-wordlist th{background:#fff;color:var(--ep-link);font-size:12.5px;font-weight:700}
+.collocations-page .colloc-wordlist td{white-space:normal;height:auto;padding:11px 12px;line-height:1.55;vertical-align:top}
+.collocations-page .colloc-wordlist td:first-child{color:var(--ep-text)}
+.collocations-page .colloc-wordlist button{height:26px;padding:0 10px;border-radius:3px;border:1px solid #c9d0d8;background:#fff;color:#34404c;font-size:12px;font-weight:600}
+.collocations-page .colloc-speech-status,.collocations-page .colloc-pronunciation-note{font-size:12px}
+
+@media(max-width:700px){
+ .collocations-page main{padding:10px}
+ .collocations-page .breadcrumb{display:none}
+ .collocations-page header{flex-wrap:wrap}
+ .collocations-page .learning-menu a{font-size:12px;padding:4px 8px}
+ .ep-field{width:100%}.colloc-filters .ep-select{flex:1;width:auto}
+ .collocations-page #flashcard-panel{padding:12px}
+}
+/* Override the earlier collocations layout (sidebar grid, rounded boxes). */
+.collocations-page #topic-menu{display:flex;flex-wrap:wrap;gap:8px;grid-column:auto;grid-row:auto}
+.collocations-page .pronunciation-settings{margin:0;padding:0;border:0;border-radius:0;background:none;gap:12px 28px}
+.collocations-page .pronunciation-settings label,.collocations-page .colloc-filters label{flex:none;font-size:13px;color:var(--ep-text)}
+.collocations-page .colloc-filters select.ep-input{height:32px;padding:0 28px 0 10px;line-height:30px;border:1px solid #cfd5dc;border-radius:3px;background-color:#fff;font-size:13px;color:var(--ep-text);flex:none;max-width:100%}
+.collocations-page #wordlist-panel{border:1px solid var(--ep-line);border-radius:0;padding:18px 22px}
+@media(max-width:700px){.collocations-page .pronunciation-settings{display:flex}.collocations-page .pronunciation-settings label,.collocations-page .colloc-filters label{flex:1 1 100%;font-size:12px}.collocations-page .colloc-filters select.ep-input{flex:1;width:auto}.collocations-page #wordlist-panel{padding:12px}}
+.collocations-page #essay-type,.collocations-page #colloc-group,.collocations-page #pronunciation-mode,.collocations-page #speech-voice{grid-column:auto;grid-row:auto;width:260px;max-width:100%;height:32px;padding:0 28px 0 10px;line-height:30px;border:1px solid #cfd5dc;border-radius:3px;font-size:13px;color:var(--ep-text);background-color:#fff}
+@media(max-width:700px){.collocations-page #essay-type,.collocations-page #colloc-group,.collocations-page #pronunciation-mode,.collocations-page #speech-voice{flex:1;width:auto}}
+.collocations-page #essay-type,.collocations-page #colloc-group,.collocations-page #pronunciation-mode,.collocations-page #speech-voice{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23444' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 11px center;cursor:pointer}
+.ep-tabs button{white-space:nowrap}
