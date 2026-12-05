@@ -3,7 +3,7 @@ let attemptStarted=false;
 let activeModule="listening",timerMode="elapsed";
 const READING_TIME_LIMIT=60*60;
 let timeLimitPending=false;
-const catalog={listening:{9:TESTS,8:window.VOL8_TESTS||{}},reading:{9:READING_TESTS}};
+const catalog={listening:{9:TESTS,8:window.VOL8_TESTS||{}},reading:{9:READING_TESTS,8:window.VOL8_READING_TESTS||{}}};
 const vols=(module=activeModule)=>Object.keys(catalog[module]).map(Number).filter(v=>Object.keys(catalog[module][v]).length).sort((a,b)=>b-a);
 const moduleName=()=>activeModule==="reading"?"Reading":"Listening";
 const groups=()=>TEST.groups||[[1,10],[11,20],[21,30],[31,40]];
