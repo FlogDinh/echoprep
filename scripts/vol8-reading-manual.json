@@ -1,0 +1,28 @@
+{
+  "_about": "Reading Vol 8 data that the DOCX sources hold only as screenshots or in mixed layouts. Transcribed verbatim from the source images/text; import-vol8-reading.py merges it.",
+  "answers": {
+    "2": {
+      "_source": "KEY Passage 2: Q14–18 answer is the letter on the following line; Q19–22 the words between the dots; Q23–26 the letter between the dots.",
+      "14": "F", "15": "D", "16": "B", "17": "A", "18": "E",
+      "19": "mail order", "20": "buying offices", "21": "large family", "22": "sale",
+      "23": "E", "24": "D", "25": "F", "26": "A"
+    },
+    "5": {
+      "_source": "KEY images image1.png (Passage 1) and image3.png (Passage 3).",
+      "1": "ii", "2": "iv", "3": "x", "4": "vi", "5": "i", "6": "vii", "7": "xii",
+      "8": "homesteads", "9": "agricultural output", "10": "wheat", "11": "company", "12": "Police Force", "13": "transcontinental railway",
+      "27": "D", "28": "B", "29": "A", "30": "D", "31": "C", "32": "C",
+      "33": "E", "34": "F", "35": "D", "36": "YES", "37": "NO", "38": "YES", "39": "NO", "40": "NOT GIVEN"
+    },
+    "12": {
+      "_source": "KEY images image2.png (Questions 6–13) and image1.png (Questions 24–26).",
+      "6": "mess", "7": "light", "8": "weather", "9": "cotton", "10": "shrub", "11": "fruit", "12": "casing", "13": "wire",
+      "24": "government", "25": "weakness", "26": "products"
+    }
+  },
+  "banks": {
+    "9": {"27": ["management", "venture", "resources", "workshops", "companies", "guidance", "finance", "theories", "outcomes", "aims", "network"]},
+    "11": {"37": ["generalisable research", "study members", "government funding", "assessments", "loyalty", "barriers to involvement", "confidentiality", "results"]},
+    "12": {"36": ["brain scans", "purpose", "unconscious factors", "questionnaire", "failures", "procedure", "rational decisions", "emotional reaction", "achievements"]}
+  }
+}

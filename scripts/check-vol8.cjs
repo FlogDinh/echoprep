@@ -27,7 +27,7 @@ assert.match(tests[8].sourceNotes.join(' '),/Câu 22/);
 // History keeps Vol 8 attempts separate from Vol 9; old records without vol stay Vol 9.
 const rows=Array.from({length:40},(_,i)=>({n:i+1,status:'blank',value:'',expected:'x'})),record={id:'v8',module:'listening',vol:8,testId:8,submittedAt:new Date().toISOString(),elapsed:1,answers:{},result:{correct:0,wrong:0,blank:40,rows}};
 assert.equal(clean(record).vol,8);assert.equal(clean(record).test,'Listening - Vol 8 · Test 8');
-assert.equal(clean({...record,vol:undefined,testId:9}).vol,9);assert.equal(clean({...record,testId:9}),null);assert.equal(clean({...record,module:'reading',testId:1}),null);
+assert.equal(clean({...record,vol:undefined,testId:9}).vol,9);assert.equal(clean({...record,testId:9}),null);assert.equal(clean({...record,module:'reading',testId:12}).test,'Reading - Vol 8 · Test 12');assert.equal(clean({...record,module:'reading',testId:13}),null);
 // Audio file names in the Vol 8 source folders map to their sections.
 const app=fs.readFileSync('dist/app.js','utf8'),audioFileSection=new Function(app.match(/function audioFileSection[\s\S]*?\n/)[0]+'return audioFileSection')();
 for(const [name,test,section] of [['1-International-Student-Travel-Agency.mp3',null,1],['4-Dyscalculia.mp3',null,4],['3-The-Just-in-Time-Supply-System-JIT.mp3',null,3],['7-2.mp3',7,2],['84.mp3',8,4],['T3-S1.mp3',3,1],['VOL 9-Part 2.mp3',null,2]])assert.deepEqual(audioFileSection(name),{test,section},name);

@@ -2,7 +2,7 @@
 
 Luyện IELTS Listening và Reading bằng tiếng Việt. Website: https://flogdinh.github.io/echoprep/.
 
-Hiện có **Listening Vol 9 Test 1–9**, **Listening Vol 8 Test 1–8** và **Reading Vol 9 Test 1–12**. Mỗi test có 40 câu; Listening chia bốn section, Reading chia ba passage. Chọn Listening / Reading → Vol 9 / Vol 8 → Test, rồi bấm **Bắt đầu làm bài** mới chạy đồng hồ. Có thể mở thẳng Vol 8 bằng `?vol=8`.
+Hiện có **Listening Vol 9 Test 1–9**, **Listening Vol 8 Test 1–8**, **Reading Vol 9 Test 1–12** và **Reading Vol 8 Test 1–12**. Mỗi test có 40 câu; Listening chia bốn section, Reading chia ba passage. Chọn Listening / Reading → Vol 9 / Vol 8 → Test, rồi bấm **Bắt đầu làm bài** mới chạy đồng hồ. Có thể mở thẳng Vol 8 bằng `?vol=8`.
 
 ## Ôn Collocations · Writing Task 2
 
@@ -64,6 +64,8 @@ Các lỗi nguồn được ghi chú trên bài và trong [báo cáo nhập li�
 - Reading Test 11 câu 13: key ghi “Varnis”; chấp nhận thêm “varnished” theo passage.
 
 Các bản key ban đầu của test mới được giữ trong `sourceAnswerKey` để đối chiếu. Không tự tạo đáp án cho Reading Test 12.
+
+**Reading Vol 8:** 12 test nhập từ `Reference/VOL 8 READING` bằng `python3 scripts/import-vol8-reading.py` (dùng lại bộ đọc đề của Vol 9; kiểm tra bằng `node scripts/check-vol8-reading.cjs`). Cả 12 test đều có key đủ 40 câu. Key dạng ảnh (Test 5 toàn bộ trừ câu 14–26, Test 12 câu 6–13 và 24–26), word bank dạng ảnh (Test 9 câu 27–32, Test 11 câu 37–40, Test 12 câu 36–40) và key Test 2 câu 14–26 (đáp án lẫn trong câu) được chép nguyên văn vào [vol8-reading-manual.json](scripts/vol8-reading-manual.json). Phần chữa trong file nguồn (đoạn trích, giải thích tiếng Việt) hiển thị ở bottom sheet; Test 3, 4, 6 chỉ có key nên hiện đáp án và đoạn liên quan nếu xác định được. Các lỗi nguồn được sửa và ghi chú trên bài: Test 5 câu 1–7 không đánh dấu vị trí heading (gán cho đoạn 2–8, đoạn 1 là mở bài, khớp key; hai đoạn cuối dính nhau trong DOCX được tách ra); Test 7 câu 1–7 heading “vill” → “viii”, câu 27–30 hướng dẫn ghi TRUE/FALSE nhưng phương án và key là YES/NO; Test 8 câu 1–4 là sơ đồ (thêm 4 ô điền dưới hình), câu 5–8 bị đánh số 6–9 trong đề; Test 9 câu 7 chấp nhận “radiocarbon dating”/“radiocarbon”, câu 11 “archaeologists”/“archaeologist”; Test 10 chỗ trống câu 9 bị ghi “(8)”; Test 11 câu 6–13 đề nguồn ghi sẵn đáp án vào chỗ trống, web thay bằng ô điền. Báo cáo nhập liệu: [import-vol8-reading-report.json](scripts/import-vol8-reading-report.json).
 
 **Listening Vol 8:** Test 1 có key và lời giải chi tiết dạng chữ cho cả 40 câu. Test 2–8 chỉ có key dạng ảnh chụp trong DOCX; key được chép nguyên văn vào [vol8-answer-keys.json](scripts/vol8-answer-keys.json) và đã đối chiếu: mọi đáp án điền từ đều xuất hiện trong transcript gốc. Các test này chưa có lời giải riêng; khi chữa bài, câu điền từ được đánh dấu đoạn transcript chứa đáp án nếu xác định được duy nhất. Biến thể chấp nhận thêm chỉ là cách viết tương đương (ví dụ ngày sinh Test 1 câu 1, “175” / “$175” cho Test 3 câu 3). Vol 8 Test 8 câu 22: đề nguồn thiếu chỗ trống (22) sau “40-minute presentation to the”; web thêm ô trống theo key “seminar group” và transcript, có ghi chú trên bài. Thư mục `FOCUS QUÝ 1-2026` (dự đoán đề theo quý) không phải bộ test 40 câu nên không đưa lên web.
 
