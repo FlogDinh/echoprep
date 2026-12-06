@@ -14,3 +14,5 @@ Reference/
 
 # Vol 8 audio is published on the site for continuous Part 1→4 playback (web copies made by import-vol8.py).
 !dist/Listening - Vol 8/*/audio/*.mp3
+# Vol 10 Listening Tests 1–4 audio, web copies made by import-vol10.py.
+!dist/Listening - Vol 10/*/audio/*.mp3
